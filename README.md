@@ -18,6 +18,7 @@ New York, NY
 | **~$1.3M** annual revenue preserved | Churn model on 10B+ subscriber interaction records, informing retention targeting | Optimum Media |
 | **49 of 117** projects flagged | LLM system that finds land-access challenges and cites its sources (graduate capstone) | The World Bank |
 | **~25%** less manual planning effort | LLM pipeline extracting budgets, headcounts and activities from mission documents | United Nations |
+| **~$145K** incremental revenue | Segmentation of 1.5M+ banking and retail customers for targeted campaigns | KPMG |
 
 ## What I'm working on
 
