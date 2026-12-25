@@ -80,7 +80,7 @@ Gradient boosting · recommendation systems · churn modeling · clustering · P
 | Data Scientist | Optimum Media | Jun 2025 – Present |
 | Data Science Intern | United Nations | Jul 2024 – Dec 2024 |
 | Data Consultant | KPMG | Sep 2022 – Jul 2023 |
-| Data Analyst | Capgemini | Jan 2021 – Aug 2022 |
+| Software Engineer | Capgemini | Jan 2021 – Aug 2022 |
 
 **M.S. in Data Science**, George Washington University (GPA 3.97/4.0)<br/>
 **BS in Electronics & Telecommunication Engineering**, KIIT University
