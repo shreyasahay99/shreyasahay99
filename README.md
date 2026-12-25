@@ -1,26 +1,94 @@
-<h1 align="center">Hi 👋, I'm Shreya Sahay</h1>
-<h3 align="center">Data Science enthusiast, currently a student at George Washington University, Washington, DC.</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shreyasahay99&label=Profile%20views&color=0e75b6&style=flat" alt="shreyasahay99" /> </p>
+# Shreya Sahay
 
-- 🔭 I’m currently working on [Music Recommendation System](https://github.com/shreyasahay99/music-recommendation-system)
+**Data scientist building production machine-learning and LLM systems that turn messy data into measurable business results.**
 
-- 🌱 I’m currently learning **Data Science and Deep Learning**
+New York, NY
 
-- 👨‍💻 All of my projects are available at [my portfolio](https://shreyasahay99.github.io/shreyaportfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shreya-228535190/)
+[![Email](https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sh10findit@gmail.com)
 
-- 📫 How to reach me **shreya.sahay@gwu.edu**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shreya-228535190" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shreya-228535190" height="30" width="40" /></a>
-</p>
+## Impact
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+| Result | How | Where |
+| :-- | :-- | :-- |
+| **~$1.3M** annual revenue preserved | Churn model on 10B+ subscriber interaction records, informing retention targeting | Optimum Media |
+| **~$145K** incremental revenue | Segmentation of 1.5M+ banking and retail customers, turned into targeting strategy | KPMG |
+| **~25%** less manual planning effort | LLM pipeline extracting budgets, headcounts and activities from mission documents | United Nations |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shreyasahay99&show_icons=true&locale=en&layout=compact" alt="shreyasahay99" /></p>
+## What I'm working on
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shreyasahay99&show_icons=true&locale=en" alt="shreyasahay99" /></p>
+I'm a Data Scientist at **Optimum Media**, where I built and maintain two production models with drift monitoring:
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shreyasahay99&" alt="shreyasahay99" /></p>
+- **Churn:** gradient-boosted ensembles on Databricks and PySpark. I'm now upgrading the model with a transformer that reads each subscriber's behavior as a chronological sequence.
+- **Recommendations:** a hybrid model combining semantic embeddings with behavioral signals, evaluated on Recall@K, CTR and engagement lift.
+
+## Featured projects
+
+### LLM document review system · The World Bank
+
+Graduate capstone, built in a team of three. It flagged land-access challenges in **49 of 117 projects**, and every finding cites its quote, page number and document type.
+
+```mermaid
+flowchart LR
+    A[Project documents<br/>Selenium] --> B[Semantic<br/>chunking]
+    B --> C[(ChromaDB<br/>vector store)]
+    C --> D[Llama 3.1 8B]
+    D --> E[Findings with quote,<br/>page and document type]
+```
+
+### More projects
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **Automated pull-request reviewer** | LLM agents check each new PR for security, performance, and style and documentation, then post one consolidated review with severity scores | Python, GitHub API, open-weight LLMs |
+| **SEC filings risk analysis** | Tracks changes in corporate risk disclosures across ~1 TB of filings | Transformer-based text similarity |
+| [**Text-to-image search**](https://github.com/shreyasahay99/Image_Captioning_FLickr32k) | Retrieves images from free-text descriptions, trained on 155,070 image–caption pairs | Vision Transformer, BERT |
+
+## Toolbox
+
+**Programming**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+
+**Cloud and big data**<br/>
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS_S3-232F3E?style=flat-square)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+**LLMs and NLP**<br/>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Llama 3.1](https://img.shields.io/badge/Llama_3.1-0467DF?style=flat-square&logo=meta&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5B4B8A?style=flat-square)
+![BERT](https://img.shields.io/badge/BERT-4A5568?style=flat-square)
+![Sentence-BERT](https://img.shields.io/badge/Sentence--BERT-4A5568?style=flat-square)<br/>
+LLM agents · retrieval and semantic chunking · fine-tuning · hallucination analysis
+
+**Machine learning and deep learning**<br/>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)<br/>
+Gradient boosting · recommendation systems · churn modeling · clustering · PCA · UMAP · anomaly detection · drift monitoring · CNNs · Vision Transformers · transfer learning · ensembles
+
+## Experience and education
+
+| Role | Organization | Dates |
+| :-- | :-- | :-- |
+| Data Scientist | Optimum Media | Jun 2025 – Present |
+| Data Science Intern | United Nations | Jul 2024 – Dec 2024 |
+| Data Consultant | KPMG | Sep 2022 – Jul 2023 |
+| Data Analyst | Capgemini | Jan 2021 – Aug 2022 |
+
+**M.S. in Data Science**, George Washington University (GPA 3.97/4.0)<br/>
+**BS in Electronics & Telecommunication Engineering**, KIIT University
+
+---
+
+<div align="center">
+
+**Want to talk data science or LLMs?** [Connect on LinkedIn](https://www.linkedin.com/in/shreya-228535190/) or [send me an email](mailto:sh10findit@gmail.com).
+
+</div>
